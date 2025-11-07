@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Rodízio de Pizzas | Pizzaria Delícia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #ff5252, #ffca28);
+      color: #fff;
+    }
+    header {
+      background-color: #d50000;
+      padding: 30px;
+      text-align: center;
+      font-family: 'Bangers', cursive;
+      font-size: 2.5em;
+      color: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    main {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+    }
+    h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+    .beneficios {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .item {
+      background-color: rgba(255,255,255,0.2);
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .item:hover {
+      transform: scale(1.05);
+      background-color: rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+<body>
+  <header>Rodízio de Pizzas 🍽️</header>
+  <main>
+    <h2>Uma explosão de sabores à vontade!</h2>
+    <p>Venha viver uma noite inesquecível com nosso rodízio de pizzas. São mais de 30 sabores, incluindo opções doces, salgadas, vegetarianas e gourmet. Tudo isso servido à vontade, com atendimento caloroso e ambiente acolhedor.</p>
+
+    <div class="beneficios">
+      <div class="item">🕕 Todos os dias a partir das 18h</div>
+      <div class="item">🍰 Inclui sobremesas e bebidas não alcoólicas</div>
+      <div class="item">🎶 Música ambiente e clima descontraído</div>
+      <div class="item">👨‍👩‍👧‍👦 Ideal para grupos, casais e famílias</div>
+      <a href="home.html">
+        <button style="background-color:#ff6f00;color:white;padding:12px 25px;border:none;border-radius:10px;font-size:1em;cursor:pointer;transition:background-color 0.3s;" onmouseover="this.style.backgroundColor='#ffd54f'" onmouseout="this.style.backgroundColor='#ff6f00'">
+          ⬅️ Voltar para o Início
+        </button>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
